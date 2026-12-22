@@ -1,5 +1,5 @@
 {
-	"name": "my-monorepo-root",
+	"name": "monorepo-ngx-ratio-image",
 	"version": "0.3.0",
 	"private": true,
 	"workspaces": [
@@ -17,10 +17,10 @@
 		"publish": "npm run publish --workspace=main"
 	},
 	"dependencies": {
-		"test": "0.0.0"
+		"testing-app": "0.0.0"
 	},
 	"devDependencies": {
-		"rimraf": "6.1.3"
+		"rimraf": "6.1.6"
 	},
 	"allowScripts": {
 		"husky@4.3.8": true,
