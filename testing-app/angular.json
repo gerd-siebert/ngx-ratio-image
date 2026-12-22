@@ -74,6 +74,10 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "port": 4203,
+            "prebundle": false
+          },
           "configurations": {
             "production": {
               "buildTarget": "test:build:production"
